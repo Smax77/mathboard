@@ -7,7 +7,7 @@
     {
       "id": "gen-trigonometry-mxf0fka6-4",
       "topic": "trigonometry",
-      "ask": "Prove the identity $\\frac{\\text{sin } 3x}{\\text{sin } x} - \\frac{\\text{cos } 3x}{\\text{cos } x} = 2$ for $x \neq \\frac{k\\theta}{2}$ where $k$ is an integer.",
+      "ask": "Prove the identity $\\frac{\\text{sin } 3x}{\\text{sin } x} - \\frac{\\text{cos } 3x}{\\text{cos } x} = 2$ for $x \\neq \\frac{k\\theta}{2}$ where $k$ is an integer.",
       "parts": [
         {
           "id": "q4",
