@@ -1,0 +1,66 @@
+{
+  "topic": "binomial-expansion",
+  "blind": false,
+  "generatedAt": "2026-12-08T18:06:47.760Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-binomial-expansion-mxf0daix-2",
+      "topic": "binomial-expansion",
+      "ask": "(a) Find the first three terms, in ascending powers of $x$, of the binomial expansion of $(4 + 5x)^{-\\frac{1}{2}}$, giving each coefficient in its simplest exact form. (b) Explain briefly how you could choose a value of $x$ to find an approximation for $\\sqrt{2}$, and state whether your substitution is valid for the expansion.",
+      "parts": [
+        {
+          "id": "q2a",
+          "marks": 4,
+          "label": "a"
+        },
+        {
+          "id": "q2b",
+          "marks": 2,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Rewrites the expression in a form ready for expansion: $4^{-\\frac{1}{2}}(1 + \\frac{5}{4}x)^{-\\frac{1}{2}}$.",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses a correct binomial expansion structure with $n = -\\frac{1}{2}$ for the bracket.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Correct unsimplified terms: $\\frac{1}{2}(1 - \\frac{5}{8}x + \\frac{75}{128}x^2)$ or equivalent.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Fully simplified terms: $\\frac{1}{2} - \\frac{5}{16}x + \\frac{75}{256}x^2$.",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes $x = -\\frac{7}{10}$ (or another valid value giving $\\sqrt{2}$) into both sides to obtain an expression involving $\\sqrt{2}$.",
+          "part": "q2b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "States that the substitution is valid because $|x| < \\frac{4}{5}$ (or $|-\\frac{7}{10}| < \\frac{4}{5}$) so the series converges.",
+          "part": "q2b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

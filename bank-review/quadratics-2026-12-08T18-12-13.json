@@ -1,0 +1,55 @@
+{
+  "topic": "quadratics",
+  "blind": false,
+  "generatedAt": "2026-12-08T18:12:13.387Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-quadratics-mxf0nqnc-3",
+      "topic": "quadratics",
+      "ask": "Find the exact values of $x$ for which $2^{2x+1} - 9(2^{x}) + 4 = 0$.",
+      "parts": [
+        {
+          "id": "q3",
+          "marks": 5,
+          "label": "single"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Rewrites the equation using index laws as $2(2^{x})^{2} - 9(2^{x}) + 4 = 0$.",
+          "part": "q3"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses a substitution, e.g. $u = 2^{x}$, to form a quadratic equation $2u^{2} - 9u + 4 = 0$.",
+          "part": "q3"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Solves the quadratic equation to obtain $u = 4$ and $u = \\frac{1}{2}$.",
+          "part": "q3"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Relates back to $x$ by evaluating $2^{x} = 4$ and $2^{x} = \\frac{1}{2}$.",
+          "part": "q3"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "States both exact solutions: $x = 2$ and $x = -1$.",
+          "part": "q3"
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

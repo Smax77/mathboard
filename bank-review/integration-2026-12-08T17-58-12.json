@@ -1,0 +1,64 @@
+{
+  "topic": "integration",
+  "blind": false,
+  "generatedAt": "2026-12-08T17:58:12.858Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-integration-mxf05sjp-1",
+      "topic": "integration",
+      "ask": "Show that $\\int_{0}^{\\pi/2} x \\cos x \\,dx = \\frac{\\pi}{2} - 1$.",
+      "parts": [
+        {
+          "id": "q1",
+          "marks": 5
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses integration by parts correctly to obtain $x \\sin x - \\int \\sin x \\,dx$ or equivalent structure.",
+          "alternatives": [
+            "Setting up $u = x$, $v' = \\cos x$ explicitly."
+          ]
+        },
+        {
+          "code": "dM1",
+          "marks": 1,
+          "award": "Integrates the remaining term correctly to $x \\sin x + \\cos x$ or equivalent.",
+          "alternatives": [
+            "Correct sign change from $-\\int \\sin x \\,dx$ to $+\\cos x$."
+          ]
+        },
+        {
+          "code": "ddM1",
+          "marks": 1,
+          "award": "Substitutes limits $\\pi/2$ and $0$ correctly into their integrated expression.",
+          "alternatives": [
+            "Substitution of $0$ yields $\\cos(0) = 1$, which must be handled."
+          ]
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains the correct expression before simplification, such as $\\left(\\frac{\\pi}{2}\\sin\\left(\\frac{\\pi}{2}\\right) + \\cos\\left(\\frac{\\pi}{2}\\right)\\right) - (0 + \\cos(0))$ or equivalent exact values.",
+          "alternatives": [
+            "Evaluates $\\frac{\\pi}{2}(1) + 0 - (0 + 1)$."
+          ]
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Reaches $\\frac{\\pi}{2} - 1$ with clear intermediate steps and no errors.",
+          "alternatives": [
+            "Given answer thoroughly justified."
+          ]
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

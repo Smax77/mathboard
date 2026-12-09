@@ -1,0 +1,54 @@
+{
+  "topic": "inequalities",
+  "blind": false,
+  "generatedAt": "2026-12-08T18:05:43.482Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-inequalities-mxf0a2if-5",
+      "topic": "inequalities",
+      "ask": "Find the set of values of $x$ satisfying the inequality $\\frac{3}{x - 2} \\ge \\frac{1}{x + 1}$.",
+      "parts": [
+        {
+          "id": "q5",
+          "marks": 6
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Combines fractions or multiplies by $(x - 2)^2(x + 1)^2$, or writes as $\\frac{3}{x - 2} - \\frac{1}{x + 1} \\ge 0$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Obtains a single fraction with a common denominator: $\\frac{3(x + 1) - (x - 2)}{(x - 2)(x + 1)} \\ge 0$."
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Simplifies numerator to $2x + 5$, giving $\\frac{2x + 5}{(x - 2)(x + 1)} \\ge 0$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Identifies all critical values: $x = -2.5$, $x = -1$, and $x = 2$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Tests regions or uses sign analysis correctly for the combined rational expression."
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$-\\frac{5}{2} \\le x < -1$ or $x > 2$ (accept set notation equivalent)."
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

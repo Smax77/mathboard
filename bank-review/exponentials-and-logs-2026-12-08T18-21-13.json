@@ -1,0 +1,95 @@
+{
+  "topic": "exponentials-and-logs",
+  "blind": false,
+  "generatedAt": "2026-12-08T18:21:13.245Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-exponentials-and-logs-mxf0ypz2-1",
+      "topic": "exponentials-and-logs",
+      "ask": "Solve the equation $2\\log_{3}(x + 4) - \\log_{3}(x - 2) = 2$ for $x > 2$.",
+      "parts": [
+        {
+          "id": "q1",
+          "marks": 5
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses the power law to combine the log terms: $\\log_{3}((x + 4)^{2}) - \\log_{3}(x - 2) = 2$, or $\\log_{3}((x + 4)^{2} / (x - 2)) = 2$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Eliminates the logarithm by writing $3^{2}$ on the right-hand side: $\\frac{(x + 4)^{2}}{x - 2} = 9$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Expands and rearranges into a three-term quadratic equation equal to zero: $x^{2} - x + 34 = 0$ or similar after incorrect expansion. Must reach a quadratic."
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Correct quadratic $x^{2} - \\dots = 0$ fully simplified, or correctly identifies that the quadratic has no real roots via the discriminant."
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Concludes that there are no real solutions (or no solutions for $x > 2$)."
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gen-exponentials-and-logs-mxf0ypz7-2",
+      "topic": "exponentials-and-logs",
+      "ask": "Given that $\\log_{p} y = 3$ and $\\log_{p} z = 5$, express in terms of $p$: (a) $\\log_{p} \\left(\\frac{y^{2}}{z}\\right)$, (b) $\\log_{p} (yz^{3})$.",
+      "parts": [
+        {
+          "id": "q2a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q2b",
+          "marks": 2,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Applies log laws correctly: $2\\log_{p} y - \\log_{p} z$.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Evaluates to $1$ (or $2(3) - 5$).",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Applies log laws correctly: $\\log_{p} y + 3\\log_{p} z$.",
+          "part": "q2b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Evaluates to $18$ (or $3 + 3(5)$).",
+          "part": "q2b"
+        }
+      ],
+      "marks": 4,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

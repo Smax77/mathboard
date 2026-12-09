@@ -1,0 +1,44 @@
+{
+  "topic": "integration",
+  "blind": false,
+  "generatedAt": "2026-12-08T18:22:52.682Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-integration-mxf106wl-1",
+      "topic": "integration",
+      "ask": "Find $\\int \\frac{3x^{2} - 2}{\\sqrt{x}}\\,dx$, writing each term in its simplest form.",
+      "parts": [
+        {
+          "id": "q1",
+          "marks": 4
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Dividing each term by $\\sqrt{x}$ and writing the integrand as a sum of powers of $x$, with at least one correct fractional index: $3x^{3/2}$ or $-2x^{-1/2}$."
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Both terms correct before integrating, with exact coefficients: $3x^{3/2} - 2x^{-1/2}$."
+        },
+        {
+          "code": "dM1",
+          "marks": 1,
+          "award": "Each power raised by one in the integration: $\\ldots x^{5/2}$ and $\\ldots x^{1/2}$. Depends on the first M."
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "${\\frac{6}{5}}x^{5/2} - 4x^{1/2} + c$, with exact fractions and the constant of integration present."
+        }
+      ],
+      "marks": 4,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

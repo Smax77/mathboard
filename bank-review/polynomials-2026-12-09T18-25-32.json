@@ -1,0 +1,83 @@
+{
+  "topic": "polynomials",
+  "blind": false,
+  "generatedAt": "2026-12-09T18:25:32.264Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-polynomials-mxggk3mk-4",
+      "topic": "polynomials",
+      "ask": "The curve $C$ has equation $y = \\frac{18x}{(x+1)(x-4)}$, where $x \\neq -1$ and $x \\neq 4$. The line $l$ has equation $y = 2x - 5$.\n\n(a) Verify that $C$ and $l$ intersect at the point where $x = 1$.\n\n(b) Show that the $x$-coordinates of the points of intersection of $C$ and $l$ satisfy the equation $2x^3 - 11x^2 - 11x + 20 = 0$.\n\n(c) Find the exact $x$-coordinates of the other two points of intersection of $C$ and $l$.",
+      "parts": [
+        {
+          "id": "q4a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q4b",
+          "marks": 2,
+          "label": "b"
+        },
+        {
+          "id": "q4c",
+          "marks": 4,
+          "label": "c"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes $x = 1$ into both $y = \\frac{18x}{(x+1)(x-4)}$ and $y = 2x - 5$.",
+          "part": "q4a"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Obtains $y = -3$ for both equations and concludes that $C$ and $l$ intersect at $x = 1$.",
+          "part": "q4a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Equates $\\frac{18x}{(x+1)(x-4)} = 2x - 5$ and expands the denominator to $x^2 - 3x - 4$.",
+          "part": "q4b"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Multiplies out $18x = (2x - 5)(x^2 - 3x - 4) = 2x^3 - 11x^2 + 7x + 20$ and rearranges with no errors to reach $2x^3 - 11x^2 - 11x + 20 = 0$.",
+          "part": "q4b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Deduces that $(x - 1)$ is a factor of $2x^3 - 11x^2 - 11x + 20$ and attempts long division or algebraic inspection to find the quadratic factor.",
+          "part": "q4c"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains the correct quadratic factor $2x^2 - 9x - 20$.",
+          "part": "q4c"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Applies the quadratic formula or completes the square on $2x^2 - 9x - 20 = 0$.",
+          "part": "q4c"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$x = \\frac{9 \\pm \\sqrt{241}}{4}$ (exact).",
+          "part": "q4c"
+        }
+      ],
+      "marks": 8,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "topic": "trigonometry",
+  "blind": false,
+  "generatedAt": "2026-12-08T18:06:24.866Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-trigonometry-mxf0fka6-4",
+      "topic": "trigonometry",
+      "ask": "Prove the identity $\\frac{\\text{sin } 3x}{\\text{sin } x} - \\frac{\\text{cos } 3x}{\\text{cos } x} = 2$ for $x \neq \\frac{k\\theta}{2}$ where $k$ is an integer.",
+      "parts": [
+        {
+          "id": "q4",
+          "marks": 5
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Combining fractions under a common denominator: $\\frac{\\text{sin } 3x \\text{cos } x - \\text{cos } 3x \\text{sin } x}{\\text{sin } x \\text{cos } x}$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Using compound angle formula for sine in the numerator: $\\text{sin}(3x - x) = \\text{sin } 2x$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Rewriting the denominator using the double angle formula for sine: $\\text{sin } x \\text{cos } x = \\frac{1}{2}\\text{sin } 2x$."
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Dividing numerator by denominator: $\\frac{\\text{sin } 2x}{\\frac{1}{2}\\text{sin } 2x}$."
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Fully concluding the proof resulting in $2$ with no errors."
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}
