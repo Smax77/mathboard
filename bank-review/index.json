@@ -1,5 +1,96 @@
 [
   {
+    "name": "sequences-and-series-2026-12-10T18-03-17",
+    "topic": "sequences-and-series",
+    "blind": false,
+    "generatedAt": "2026-12-10T18:03:17.642Z",
+    "count": 1
+  },
+  {
+    "name": "roots-of-polynomials-2026-12-10T17-57-49",
+    "topic": "roots-of-polynomials",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:57:49.800Z",
+    "count": 3
+  },
+  {
+    "name": "functions-2026-12-10T17-42-22",
+    "topic": "functions",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:42:22.677Z",
+    "count": 3
+  },
+  {
+    "name": "vectors-2026-12-10T17-26-52",
+    "topic": "vectors",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:26:52.908Z",
+    "count": 3
+  },
+  {
+    "name": "proof-by-induction-2026-12-10T17-23-52",
+    "topic": "proof-by-induction",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:23:52.512Z",
+    "count": 3
+  },
+  {
+    "name": "roots-of-polynomials-2026-12-10T17-10-20",
+    "topic": "roots-of-polynomials",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:10:20.336Z",
+    "count": 1
+  },
+  {
+    "name": "complex-numbers-2026-12-10T17-09-41",
+    "topic": "complex-numbers",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:09:41.887Z",
+    "count": 2
+  },
+  {
+    "name": "vectors-2026-12-10T17-07-50",
+    "topic": "vectors",
+    "blind": false,
+    "generatedAt": "2026-12-10T17:07:50.246Z",
+    "count": 1
+  },
+  {
+    "name": "complex-numbers-2026-12-09T23-14-39",
+    "topic": "complex-numbers",
+    "blind": false,
+    "generatedAt": "2026-12-09T23:14:39.247Z",
+    "count": 3
+  },
+  {
+    "name": "matrices-2026-12-09T23-13-10",
+    "topic": "matrices",
+    "blind": false,
+    "generatedAt": "2026-12-09T23:13:10.067Z",
+    "count": 3
+  },
+  {
+    "name": "binomial-expansion-2026-12-09T23-07-30",
+    "topic": "binomial-expansion",
+    "blind": false,
+    "generatedAt": "2026-12-09T23:07:30.052Z",
+    "count": 3
+  },
+  {
+    "name": "numerical-methods-2026-12-09T23-04-04",
+    "topic": "numerical-methods",
+    "blind": false,
+    "generatedAt": "2026-12-09T23:04:04.897Z",
+    "count": 1
+  },
+  {
+    "name": "trigonometry-2026-12-09T22-59-06",
+    "topic": "trigonometry",
+    "blind": false,
+    "generatedAt": "2026-12-09T22:59:06.942Z",
+    "count": 3
+  },
+  {
     "name": "trigonometry-2026-12-08T18-06-24",
     "topic": "trigonometry",
     "blind": false,

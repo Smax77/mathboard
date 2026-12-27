@@ -1,0 +1,164 @@
+{
+  "topic": "trigonometry",
+  "blind": false,
+  "generatedAt": "2026-12-09T22:59:06.942Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-trigonometry-mxgqbtxp-1",
+      "topic": "trigonometry",
+      "ask": "Given that $\\theta$ is small and measured in radians, (a) show that $\\dfrac{3\\sin 2\\theta + \\tan 4\\theta}{1 - \\cos 3\\theta} \\approx \\dfrac{20}{9\\theta}$. (b) Explain why this approximation cannot be used to estimate the value of $\\dfrac{3\\sin 2\\theta + \\tan 4\\theta}{1 - \\cos 3\\theta}$ when $\\theta = 0$.",
+      "parts": [
+        {
+          "id": "q1a",
+          "marks": 3,
+          "label": "a"
+        },
+        {
+          "id": "q1b",
+          "marks": 1,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses small-angle approximations $\\sin 2\\theta \\approx 2\\theta$, $\\tan 4\\theta \\approx 4\\theta$, or $\\cos 3\\theta \\approx 1 - \\dfrac{9\\theta^2}{2}$ in the expression.",
+          "part": "q1a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes all three approximations correctly to reach $\\dfrac{3(2\\theta) + 4\\theta}{1 - \\left(1 - \\dfrac{9\\theta^2}{2}\\right)}$.",
+          "part": "q1a"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Simplifies $\\dfrac{10\\theta}{\\dfrac{9\\theta^2}{2}}$ correctly to reach $\\dfrac{20}{9\\theta}$ with no algebraic errors.",
+          "part": "q1a"
+        },
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "States that substituting $\\theta = 0$ into $\\dfrac{20}{9\\theta}$ leads to division by zero, which is undefined.",
+          "part": "q1b"
+        }
+      ],
+      "marks": 4,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-trigonometry-mxgqbty6-2",
+      "topic": "trigonometry",
+      "ask": "(a) Show that the equation $3\\cos 2x + 7\\sin x - 5 = 0$ can be written in the form $6\\sin^2 x - 7\\sin x + 2 = 0$. (b) Hence solve, for $0 \\le x < 2\\pi$, the equation $3\\cos 2x + 7\\sin x - 5 = 0$, giving your answers in terms of $\\pi$ where appropriate.",
+      "parts": [
+        {
+          "id": "q2a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q2b",
+          "marks": 4,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes $\\cos 2x = 1 - 2\\sin^2 x$ into $3\\cos 2x + 7\\sin x - 5 = 0$.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Expands and rearranges correctly to obtain $6\\sin^2 x - 7\\sin x + 2 = 0$ with no errors.",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Solves $6\\sin^2 x - 7\\sin x + 2 = 0$ for $\\sin x$, obtaining $\\sin x = \\frac{1}{2}$ or $\\sin x = \\frac{2}{3}$.",
+          "part": "q2b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains $x = \\frac{\\pi}{6}$ and $x = \\frac{5\\pi}{6}$.",
+          "part": "q2b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses inverse sine to find at least one value for $x$ in radians from $\\sin x = \\frac{2}{3}$.",
+          "part": "q2b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains awrt $0.730$ and awrt $2.41$ (or $\\pi - 0.730$), with no extra solutions in $0 \\le x < 2\\pi$.",
+          "part": "q2b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-trigonometry-mxgqbtyl-5",
+      "topic": "trigonometry",
+      "ask": "(a) Show that $\\cos(2\\arcsin x) = 1 - 2x^2$ for $-1 \\le x \\le 1$. (b) Hence solve the equation $\\cos(2\\arcsin x) = x$ for $-1 \\le x \\le 1$, giving your answers in exact form.",
+      "parts": [
+        {
+          "id": "q5a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q5b",
+          "marks": 3,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Sets $\\theta = \\arcsin x$, giving $\\sin\\theta = x$, and applies $\\cos 2\\theta = 1 - 2\\sin^2\\theta$.",
+          "part": "q5a"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Replaces $\\sin\\theta$ with $x$ to show $\\cos(2\\arcsin x) = 1 - 2x^2$.",
+          "part": "q5a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Equates $1 - 2x^2 = x$ and forms the 3-term quadratic $2x^2 + x - 1 = 0$.",
+          "part": "q5b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Solves $2x^2 + x - 1 = 0$ by factorisation or formula to find values for $x$.",
+          "part": "q5b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$x = \\dfrac{1}{2}$ and $x = -1$ only.",
+          "part": "q5b"
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    }
+  ]
+}

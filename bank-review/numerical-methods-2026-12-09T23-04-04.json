@@ -1,0 +1,66 @@
+{
+  "topic": "numerical-methods",
+  "blind": false,
+  "generatedAt": "2026-12-09T23:04:04.897Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-numerical-methods-mxgqhmla-1",
+      "topic": "numerical-methods",
+      "ask": "A table gives values of $y$ at $x = 1, 1.5, 2, 2.5, 3$ as $a, 4.2, b, 1.8, 1.0$ respectively. The trapezium rule with all the values gives an estimate of $7.15$ for the area bounded by the curve, the $x$-axis and the lines $x = 1$ and $x = 3$.\n(a) Show that $a + 2b = 15.6$.\n(b) Given also that the sum of the five $y$-values is $16.6$, find the value of $a$ and the value of $b$.",
+      "parts": [
+        {
+          "id": "q1a",
+          "marks": 3,
+          "label": "a"
+        },
+        {
+          "id": "q1b",
+          "marks": 3,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "Stating or using the strip width $h = 0.5$.",
+          "part": "q1a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Forming $\\frac{1}{2}(0.5)[a + 1.0 + 2(4.2 + b + 1.8)] = 7.15$, showing a complete application of the trapezium rule with all given values.",
+          "part": "q1a"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Reaching $a + 2b = 15.6$ with correct, unrounded algebra.",
+          "part": "q1a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Using $a + 4.2 + b + 1.8 + 1.0 = 16.6$ to obtain $a + b = 9.6$ and attempting to solve simultaneously with $a + 2b = 15.6$.",
+          "part": "q1b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Correctly finding $b = 6$ (or $a = 3.6$).",
+          "part": "q1b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Both $a = 3.6$ and $b = 6$.",
+          "part": "q1b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    }
+  ]
+}

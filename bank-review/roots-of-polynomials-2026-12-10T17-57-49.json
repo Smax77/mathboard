@@ -1,0 +1,176 @@
+{
+  "topic": "roots-of-polynomials",
+  "blind": false,
+  "generatedAt": "2026-12-10T17:57:49.800Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-roots-of-polynomials-mxhv0sen-2",
+      "topic": "roots-of-polynomials",
+      "ask": "The cubic equation $3x^{3} - 2x^{2} + 4x - 1 = 0$ has roots $\\alpha, \\beta, \\gamma$. Without solving the cubic equation, find a cubic equation with integer coefficients whose roots are $(3\\alpha + 1)$, $(3\\beta + 1)$ and $(3\\gamma + 1)$.",
+      "parts": [
+        {
+          "id": "q2",
+          "marks": 5
+        }
+      ],
+      "guide": [
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "States or uses the transformation $u = 3x + 1$, giving $x = \\dfrac{u - 1}{3}$.",
+          "part": "q2"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes $x = \\dfrac{u - 1}{3}$ into $3x^{3} - 2x^{2} + 4x - 1 = 0$.",
+          "part": "q2"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Multiplies through by 9 (or equivalent common denominator) to eliminate fractions.",
+          "part": "q2"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Expands $(u - 1)^{3}$ and $(u - 1)^{2}$ correctly and attempts to collect like terms.",
+          "part": "q2"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains $u^{3} - 5u^{2} + 19u - 24 = 0$ or any non-zero integer multiple equal to 0.",
+          "part": "q2"
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-roots-of-polynomials-mxhv0sf4-4",
+      "topic": "roots-of-polynomials",
+      "ask": "The polynomial $\\mathrm{f}(x) = 2x^{4} + ax^{3} + bx^{2} + cx + d$, where $a, b, c, d$ are real constants, has $2 - \\mathrm{i}$ as a complex root, and $x = 3$ and $x = 1$ as two of its real roots. (a) State the fourth root of $\\mathrm{f}(x) = 0$ and justify your answer. (b) Determine the values of $a, b, c$ and $d$.",
+      "parts": [
+        {
+          "id": "q4a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q4b",
+          "marks": 4,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "States the fourth root is $2 + \\mathrm{i}$.",
+          "part": "q4a"
+        },
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "Gives valid justification: the coefficients of $\\mathrm{f}(x)$ are real, so complex roots must occur in conjugate pairs.",
+          "part": "q4a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Forms quadratic factor $(x - (2 - \\mathrm{i}))(x - (2 + \\mathrm{i})) = x^{2} - 4x + 5$ and real product $(x - 3)(x - 1) = x^{2} - 4x + 3$.",
+          "part": "q4b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Multiplies the two quadratic expressions to obtain $x^{4} - 8x^{3} + 24x^{2} - 32x + 15$.",
+          "part": "q4b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Multiplies by 2 to match the leading coefficient of $2x^{4}$.",
+          "part": "q4b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$a = -16$, $b = 48$, $c = -64$ and $d = 30$.",
+          "part": "q4b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-roots-of-polynomials-mxhv0sfl-5",
+      "topic": "roots-of-polynomials",
+      "ask": "The quartic equation $x^{4} - 3x^{3} + 2x^{2} - 4x + 5 = 0$ has roots $\\alpha, \\beta, \\gamma$ and $\\delta$. (a) Show that the equation with roots $\\dfrac{1}{\\alpha}, \\dfrac{1}{\\beta}, \\dfrac{1}{\\gamma}$ and $\\dfrac{1}{\\delta}$ is $5y^{4} - 4y^{3} + 2y^{2} - 3y + 1 = 0$. (b) Hence, find the exact value of $\\dfrac{1}{\\alpha^{2}} + \\dfrac{1}{\\beta^{2}} + \\dfrac{1}{\\gamma^{2}} + \\dfrac{1}{\\delta^{2}}$.",
+      "parts": [
+        {
+          "id": "q5a",
+          "marks": 3,
+          "label": "a"
+        },
+        {
+          "id": "q5b",
+          "marks": 4,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses substitution $y = \\dfrac{1}{x}$, giving $x = \\dfrac{1}{y}$.",
+          "part": "q5a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes $x = \\dfrac{1}{y}$ into $x^{4} - 3x^{3} + 2x^{2} - 4x + 5 = 0$ and multiplies through by $y^{4}$.",
+          "part": "q5a"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Fully convincing algebra leading to $5y^{4} - 4y^{3} + 2y^{2} - 3y + 1 = 0$ with no steps omitted.",
+          "part": "q5a"
+        },
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "States $\\sum y = \\dfrac{4}{5}$ and $\\sum y_{1}y_{2} = \\dfrac{2}{5}$ for the roots of the new equation.",
+          "part": "q5b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses identity $\\sum y^{2} = (\\sum y)^{2} - 2\\sum y_{1}y_{2}$.",
+          "part": "q5b"
+        },
+        {
+          "code": "A1ft",
+          "marks": 1,
+          "award": "Substitutes their values correctly into the identity: $\\left(\\dfrac{4}{5}\\right)^{2} - 2\\left(\\dfrac{2}{5}\\right)$.",
+          "part": "q5b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$-\\dfrac{4}{25}$ oe.",
+          "part": "q5b"
+        }
+      ],
+      "marks": 7,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    }
+  ]
+}

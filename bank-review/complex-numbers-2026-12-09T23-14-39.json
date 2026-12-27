@@ -1,0 +1,188 @@
+{
+  "topic": "complex-numbers",
+  "blind": false,
+  "generatedAt": "2026-12-09T23:14:39.247Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-complex-numbers-mxgqv4qa-3",
+      "topic": "complex-numbers",
+      "ask": "The complex number $z = \\mathrm{e}^{\\mathrm{i}\\theta}$, where $\\theta$ is real.\n(a) Show that $z^{n} - \\frac{1}{z^{n}} = 2\\mathrm{i}\\sin n\\theta$, where $n$ is a positive integer.\n(b) Express $\\sin^{5}\\theta$ in terms of $\\sin 5\\theta$, $\\sin 3\\theta$ and $\\sin\\theta$.",
+      "parts": [
+        {
+          "id": "q3a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q3b",
+          "marks": 5,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Writes $z = \\cos\\theta + \\mathrm{i}\\sin\\theta$ and uses de Moivre's theorem to get $z^{n} = \\cos n\\theta + \\mathrm{i}\\sin n\\theta$ and $\\frac{1}{z^{n}} = \\cos n\\theta - \\mathrm{i}\\sin n\\theta$.",
+          "part": "q3a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Subtracts the expressions so the real parts cancel and obtains $2\\mathrm{i}\\sin n\\theta$.",
+          "part": "q3a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Writes $\\sin\\theta = \\frac{1}{2\\mathrm{i}}\\left(z - \\frac{1}{z}\\right)$ and raises it to the fifth power.",
+          "part": "q3b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Expands with the correct binomial coefficients $1, 5, 10, 10, 5, 1$ and alternates signs correctly.",
+          "part": "q3b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Correct expansion in terms of powers of $z$ and $\\mathrm{i}^{5}$.",
+          "part": "q3b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Groups the terms with matching powers and uses part (a) to convert them to sines.",
+          "part": "q3b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$\\sin^{5}\\theta = \\frac{1}{16}\\left(\\sin 5\\theta - 5\\sin 3\\theta + 10\\sin\\theta\\right)$.",
+          "part": "q3b"
+        }
+      ],
+      "marks": 7,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gen-complex-numbers-mxgqv4r8-5",
+      "topic": "complex-numbers",
+      "ask": "Find all the roots of the equation $z^{5} - 32 = 0$, giving your answers in the form $r\\mathrm{e}^{\\mathrm{i}\\theta}$, where $r > 0$ and $-\\pi < \\theta \\le \\pi$.",
+      "parts": [
+        {
+          "id": "q5",
+          "marks": 5,
+          "label": "5"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Expresses $32$ in polar exponential form $32\\mathrm{e}^{\\mathrm{i}(0 + 2k\\pi)}$.",
+          "part": "q5"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Applies de Moivre's theorem to find the roots $z = 2\\mathrm{e}^{\\mathrm{i}\\frac{2k\\pi}{5}}$ for integer values of $k$.",
+          "part": "q5"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "At least three correct roots found.",
+          "part": "q5"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "All five roots correct: $2$, $2\\mathrm{e}^{\\mathrm{i}\\frac{2\\pi}{5}}$, $2\\mathrm{e}^{\\mathrm{i}\\frac{4\\pi}{5}}$, $2\\mathrm{e}^{-\\mathrm{i}\\frac{4\\pi}{5}}$, $2\\mathrm{e}^{-\\mathrm{i}\\frac{2\\pi}{5}}$.",
+          "part": "q5"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "All angles restricted to the range $-\\pi < \\theta \\le \\pi$.",
+          "part": "q5"
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gen-complex-numbers-mxgqv4rq-6",
+      "topic": "complex-numbers",
+      "ask": "The transformation from the $z$-plane to the $w$-plane is given by $w = \\frac{z - \\mathrm{i}}{z + 1}$.\nThe region $|z| \\le 1$ in the $z$-plane is mapped to a region $R$ in the $w$-plane.\n(a) Find $z$ in terms of $w$.\n(b) Deduce the Cartesian equation of the boundary of the region $R$.\n(c) Sketch the region $R$ in the $w$-plane.",
+      "parts": [
+        {
+          "id": "q6a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q6b",
+          "marks": 3,
+          "label": "b"
+        },
+        {
+          "id": "q6c",
+          "marks": 2,
+          "label": "c"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Rearranges $w(z + 1) = z - \\mathrm{i}$ to make $z$ the subject.",
+          "part": "q6a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$z = \\frac{\\mathrm{i} + w}{1 - w}$ (or equivalent).",
+          "part": "q6a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes the expression for $z$ into $|z| \\le 1$ to give $\\left|\\frac{\\mathrm{i} + w}{1 - w}\\right| \\le 1$.",
+          "part": "q6b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Multiplies out to $|\\mathrm{i} + w| \\le |1 - w|$ and writes $w = u + \\mathrm{i}v$ to square both sides.",
+          "part": "q6b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Cartesian equation of the boundary is $u + v = 0$ (or $y = -x$).",
+          "part": "q6b"
+        },
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "Straight line $u + v = 0$ drawn correctly on the $w$-plane.",
+          "part": "q6c"
+        },
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "Correct half-plane shaded containing the origin.",
+          "part": "q6c"
+        }
+      ],
+      "marks": 7,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

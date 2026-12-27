@@ -1,0 +1,170 @@
+{
+  "topic": "binomial-expansion",
+  "blind": false,
+  "generatedAt": "2026-12-09T23:07:30.052Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-binomial-expansion-mxgqm4eo-1",
+      "topic": "binomial-expansion",
+      "ask": "(a) Find the first four terms, in ascending powers of $x$, of the binomial expansion of $(1 - 6x)^{-1/3}$, writing each term in simplest form.\n(b) State the set of values of $x$ for which this expansion is valid.",
+      "parts": [
+        {
+          "id": "q1a",
+          "marks": 3,
+          "label": "a"
+        },
+        {
+          "id": "q1b",
+          "marks": 1,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses binomial expansion formula with $n = -\\frac{1}{3}$ and term $-6x$, showing correct structure for at least one of the third or fourth terms, e.g. $\\frac{(-1/3)(-4/3)}{2!}(-6x)^2$ or $\\frac{(-1/3)(-4/3)(-7/3)}{3!}(-6x)^3$.",
+          "part": "q1a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Correct unsimplified expansion, e.g. $1 + \\left(-\\frac{1}{3}\\right)(-6x) + \\frac{(-1/3)(-4/3)}{2!}(-6x)^2 + \\frac{(-1/3)(-4/3)(-7/3)}{3!}(-6x)^3$.",
+          "part": "q1a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$1 + 2x + 8x^2 + \\frac{112}{3}x^3$ or equivalent simplified fractional form.",
+          "part": "q1a"
+        },
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "States $|x| < \\frac{1}{6}$ or $-\\frac{1}{6} < x < \\frac{1}{6}$.",
+          "part": "q1b"
+        }
+      ],
+      "marks": 4,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-binomial-expansion-mxgqm4f6-2",
+      "topic": "binomial-expansion",
+      "ask": "(a) Find the first four terms, in ascending powers of $x$, of the binomial expansion of $\\sqrt{9 + 4x}$, writing each coefficient as a simplified fraction.\n(b) Substitute $x = \\frac{1}{2}$ into the expansion from part (a) to find an approximation for $\\sqrt{11}$, giving your answer as a fraction in simplest form.",
+      "parts": [
+        {
+          "id": "q2a",
+          "marks": 4,
+          "label": "a"
+        },
+        {
+          "id": "q2b",
+          "marks": 2,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "Factors out $9$ correctly to write $\\sqrt{9 + 4x} = 3\\left(1 + \\frac{4}{9}x\\right)^{1/2}$.",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Attempts binomial expansion of $\\left(1 + \\frac{4}{9}x\\right)^{1/2}$ with $n = \\frac{1}{2}$, showing correct structure for the 3rd or 4th term.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Correct unsimplified expression inside brackets, e.g. $3\\left[1 + \\frac{1}{2}\\left(\\frac{4}{9}x\\right) + \\frac{(1/2)(-1/2)}{2!}\\left(\\frac{4}{9}x\\right)^2 + \\frac{(1/2)(-1/2)(-3/2)}{3!}\\left(\\frac{4}{9}x\\right)^3\\right]$.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$3 + \\frac{2}{3}x - \\frac{2}{27}x^2 + \\frac{4}{243}x^3$ or equivalent fully simplified terms.",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Substitutes $x = \\frac{1}{2}$ into their expansion $3 + \\frac{2}{3}x - \\frac{2}{27}x^2 + \\frac{4}{243}x^3$ and evaluates all terms.",
+          "part": "q2b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$\\frac{806}{243}$ or equivalent exact single fraction.",
+          "part": "q2b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-binomial-expansion-mxgqm4g5-6",
+      "topic": "binomial-expansion",
+      "ask": "(a) Find the first four terms, in ascending powers of $x$, of the binomial expansion of $(2 - 3x)^5$, giving each coefficient as an integer.\n(b) Given that the coefficient of $x^2$ in the expansion of $(1 + ax)(2 - 3x)^5$ is 120, find the value of the constant $a$.",
+      "parts": [
+        {
+          "id": "q6a",
+          "marks": 3,
+          "label": "a"
+        },
+        {
+          "id": "q6b",
+          "marks": 3,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses binomial expansion for $(2 - 3x)^5$ showing terms with correct structure, e.g. $2^5 + \\binom{5}{1}2^4(-3x) + \\binom{5}{2}2^3(-3x)^2 + \\binom{5}{3}2^2(-3x)^3$.",
+          "part": "q6a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "At least two correct non-constant terms from $-240x$, $720x^2$, $-1080x^3$.",
+          "part": "q6a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$32 - 240x + 720x^2 - 1080x^3$.",
+          "part": "q6a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Multiplies expansion by $(1 + ax)$ to collect terms in $x^2$, obtaining $720 - 240a$.",
+          "part": "q6b"
+        },
+        {
+          "code": "dM1",
+          "marks": 1,
+          "award": "Sets their $x^2$ coefficient equal to 120, i.e. $720 - 240a = 120$, and solves for $a$.",
+          "part": "q6b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$a = \\frac{5}{2}$ or $a = 2.5$.",
+          "part": "q6b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    }
+  ]
+}

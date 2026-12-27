@@ -1,0 +1,197 @@
+{
+  "topic": "vectors",
+  "blind": false,
+  "generatedAt": "2026-12-10T17:26:52.908Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-vectors-mxhtwbie-1",
+      "topic": "vectors",
+      "ask": "Relative to a fixed origin $O$, the point $A$ has position vector $3\\mathbf{i} - 2\\mathbf{j} + 4\\mathbf{k}$ and the point $B$ has position vector $7\\mathbf{i} + 2\\mathbf{j} - 4\\mathbf{k}$. (a) Find $\\overrightarrow{AB}$. (b) Calculate $|\\overrightarrow{AB}|$, giving your answer in the form $a\\sqrt{b}$, where $a$ and $b$ are integers. (c) Given that the point $C$ has position vector $p\\mathbf{i} + 6\\mathbf{j} + q\\mathbf{k}$ and that $\\overrightarrow{AC}$ is parallel to $\\overrightarrow{AB}$, find the values of the constants $p$ and $q$.",
+      "parts": [
+        {
+          "id": "q1a",
+          "marks": 1,
+          "label": "a"
+        },
+        {
+          "id": "q1b",
+          "marks": 2,
+          "label": "b"
+        },
+        {
+          "id": "q1c",
+          "marks": 2,
+          "label": "c"
+        }
+      ],
+      "guide": [
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "$\\overrightarrow{AB} = 4\\mathbf{i} + 4\\mathbf{j} - 8\\mathbf{k}$",
+          "part": "q1a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Attempts $|\\overrightarrow{AB}| = \\sqrt{4^2 + 4^2 + (-8)^2}$ or $\\sqrt{16 + 16 + 64}$ with the three components squared and added.",
+          "part": "q1b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$4\\sqrt{6}$",
+          "part": "q1b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Forms $\\overrightarrow{AC} = (p-3)\\mathbf{i} + 8\\mathbf{j} + (q-4)\\mathbf{k}$ and equates to $k\\overrightarrow{AB}$ to find $k = 2$ by comparing $\\mathbf{j}$-components.",
+          "part": "q1c"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$p = 11$ and $q = -12$",
+          "part": "q1c"
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-vectors-mxhtwbj0-2",
+      "topic": "vectors",
+      "ask": "In triangle $OAB$, $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$. The point $P$ lies on $OA$ such that $OP : PA = 2 : 1$. The point $Q$ is the midpoint of $AB$. The line through $P$ and $Q$ is extended to meet the line $OB$ at the point $R$. (a) Find $\\overrightarrow{PQ}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$. (b) Show that $\\overrightarrow{OR} = \\left(\\frac{2}{3} - \\frac{1}{6}k\\right)\\mathbf{a} + \\frac{1}{2}k\\mathbf{b}$, where $k$ is a scalar constant. (c) Hence prove that $\\overrightarrow{OR} = 2\\mathbf{b}$ and state the ratio $OB : BR$.",
+      "parts": [
+        {
+          "id": "q2a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q2b",
+          "marks": 2,
+          "label": "b"
+        },
+        {
+          "id": "q2c",
+          "marks": 2,
+          "label": "c"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Valid method to find $\\overrightarrow{PQ} = \\overrightarrow{OQ} - \\overrightarrow{OP}$ using $\\overrightarrow{OP} = \\frac{2}{3}\\mathbf{a}$ and $\\overrightarrow{OQ} = \\frac{1}{2}\\mathbf{a} + \\frac{1}{2}\\mathbf{b}$.",
+          "part": "q2a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$\\overrightarrow{PQ} = -\\frac{1}{6}\\mathbf{a} + \\frac{1}{2}\\mathbf{b}$",
+          "part": "q2a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses $\\overrightarrow{OR} = \\overrightarrow{OP} + k\\overrightarrow{PQ} = \\frac{2}{3}\\mathbf{a} + k\\left(-\\frac{1}{6}\\mathbf{a} + \\frac{1}{2}\\mathbf{b}\\right)$.",
+          "part": "q2b"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Correct expansion and factorisation leading to the given expression $\\overrightarrow{OR} = \\left(\\frac{2}{3} - \\frac{1}{6}k\\right)\\mathbf{a} + \\frac{1}{2}k\\mathbf{b}$.",
+          "part": "q2b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "States that the coefficient of $\\mathbf{a}$ must be $0$ because $R$ lies on $OB$, setting $\\frac{2}{3} - \\frac{1}{6}k = 0$ to find $k = 4$.",
+          "part": "q2c"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Substitutes $k = 4$ into $\\overrightarrow{OR}$ to get $\\overrightarrow{OR} = 2\\mathbf{b}$ and states $OB : BR = 1 : 1$.",
+          "part": "q2c"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    },
+    {
+      "id": "gen-vectors-mxhtwbjh-3",
+      "topic": "vectors",
+      "ask": "Relative to a fixed origin $O$, the points $A$, $B$ and $C$ have position vectors $\\overrightarrow{OA} = -\\mathbf{i} - 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OB} = \\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$ and $\\overrightarrow{OC} = 5\\mathbf{i} + \\mathbf{j} + 2\\mathbf{k}$. (a) Find the vectors $\\overrightarrow{BA}$ and $\\overrightarrow{BC}$. (b) Show that $\\cos \\angle ABC = \\frac{\\sqrt{5}}{5}$. (c) Hence find the exact area of triangle $ABC$.",
+      "parts": [
+        {
+          "id": "q3a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q3b",
+          "marks": 3,
+          "label": "b"
+        },
+        {
+          "id": "q3c",
+          "marks": 2,
+          "label": "c"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Subtracts position vectors to find at least one of $\\overrightarrow{BA}$ or $\\overrightarrow{BC}$, e.g. $\\overrightarrow{BA} = \\overrightarrow{OA} - \\overrightarrow{OB}$.",
+          "part": "q3a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$\\overrightarrow{BA} = -2\\mathbf{i} - 5\\mathbf{j} + 4\\mathbf{k}$ and $\\overrightarrow{BC} = 4\\mathbf{i} - 2\\mathbf{j} + 4\\mathbf{k}$.",
+          "part": "q3a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Finds $|\\overrightarrow{BA}| = \\sqrt{(-2)^2 + (-5)^2 + 4^2} = \\sqrt{45} = 3\\sqrt{5}$ and $|\\overrightarrow{BC}| = \\sqrt{4^2 + (-2)^2 + 4^2} = 6$.",
+          "part": "q3b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Calculates scalar product $\\overrightarrow{BA} \\cdot \\overrightarrow{BC} = (-2)(4) + (-5)(-2) + (4)(4) = 18$ and applies $\\cos \\angle ABC = \\frac{\\overrightarrow{BA} \\cdot \\overrightarrow{BC}}{|\\overrightarrow{BA}||\\overrightarrow{BC}|}$.",
+          "part": "q3b"
+        },
+        {
+          "code": "A1*",
+          "marks": 1,
+          "award": "Fully correct proof leading to $\\cos \\angle ABC = \\frac{18}{18\\sqrt{5}} = \\frac{1}{\\sqrt{5}} = \\frac{\\sqrt{5}}{5}$.",
+          "part": "q3b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses $\\sin \\angle ABC = \\sqrt{1 - \\left(\\frac{\\sqrt{5}}{5}\\right)^2} = \\frac{2}{\\sqrt{5}}$ and applies $\\text{Area} = \\frac{1}{2}|\\overrightarrow{BA}||\\overrightarrow{BC}|\\sin \\angle ABC$.",
+          "part": "q3c"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$\\text{Area} = 18$",
+          "part": "q3c"
+        }
+      ],
+      "marks": 7,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash"
+    }
+  ]
+}

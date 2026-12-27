@@ -1,0 +1,119 @@
+{
+  "topic": "complex-numbers",
+  "blind": false,
+  "generatedAt": "2026-12-10T17:09:41.887Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-complex-numbers-mxhtaubd-4",
+      "topic": "complex-numbers",
+      "ask": "Let $z = \\cos\\theta + i\\sin\\theta$, where $\\theta$ is real. (a) Express $z - \\frac{1}{z}$ in terms of $\\sin\\theta$. (b) Using the binomial theorem or otherwise, show that $\\sin^{4}\\theta = \\frac{1}{8}(\\cos 4\\theta - 4\\cos 2\\theta + 3)$.",
+      "parts": [
+        {
+          "id": "q4a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q4b",
+          "marks": 5,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Writes $\\frac{1}{z} = \\cos\\theta - i\\sin\\theta$ using de Moivre's theorem or properties of complex conjugates.",
+          "part": "q4a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains $2i\\sin\\theta$ or simplifies to $z - \\frac{1}{z} = 2i\\sin\\theta$.",
+          "part": "q4a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Considers $\\left(z - \\frac{1}{z}\\right)^{4}$ and links to $(2i\\sin\\theta)^{4}$.",
+          "part": "q4b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Expands $\\left(z - \\frac{1}{z}\\right)^{4}$ using binomial coefficients $1, -4, 6, -4, 1$.",
+          "part": "q4b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains the expansion in terms of powers of $z$: $z^{4} - 4z^{2} + 6 - 4z^{-2} + z^{-4}$.",
+          "part": "q4b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Groups terms as $(z^{4} + z^{-4}) - 4(z^{2} + z^{-2}) + 6$ and uses standard multiple angle results for cosines.",
+          "part": "q4b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Reaches the given result $\\sin^{4}\\theta = \\frac{1}{8}(\\cos 4\\theta - 4\\cos 2\\theta + 3)$ with clear algebraic steps.",
+          "part": "q4b"
+        }
+      ],
+      "marks": 7,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gen-complex-numbers-mxhtaubs-5",
+      "topic": "complex-numbers",
+      "ask": "Find the two square roots of the complex number $w = 7 - 24i$, giving your answers in the form $x + iy$, where $x$ and $y$ are exact real numbers.",
+      "parts": [
+        {
+          "id": "q5",
+          "marks": 5,
+          "label": "a"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Equates $(x + iy)^{2} = 7 - 24i$ to obtain simultaneous equations for $x$ and $y$.",
+          "part": "q5"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains the correct equations $x^{2} - y^{2} = 7$ and $2xy = -24$.",
+          "part": "q5"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses the modulus equation $x^{2} + y^{2} = \\sqrt{7^{2} + (-24)^{2}} = 25$ alongside $x^{2} - y^{2} = 7$.",
+          "part": "q5"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Finds the values $x^{2} = 16$ and $y^{2} = 9$, leading to $x = \\pm 4$ and $y = \\pm 3$.",
+          "part": "q5"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "States both square roots correctly: $4 - 3i$ and $-4 + 3i$.",
+          "part": "q5"
+        }
+      ],
+      "marks": 5,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

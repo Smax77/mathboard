@@ -1,0 +1,43 @@
+{
+  "topic": "sequences-and-series",
+  "blind": false,
+  "generatedAt": "2026-12-10T18:03:17.642Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-sequences-and-series-mxhv7fgj-4",
+      "topic": "sequences-and-series",
+      "ask": "Evaluate the exact value of $\\sum_{n=1}^{\\infty} 12\\left(\\frac{1}{4}\\right)^n$.",
+      "parts": [
+        {
+          "id": "q4",
+          "marks": 3,
+          "label": ""
+        }
+      ],
+      "guide": [
+        {
+          "code": "B1",
+          "marks": 1,
+          "award": "Deduces the first term $a = 3$ (using $n = 1$) or common ratio $r = \\frac{1}{4}$.",
+          "part": "q4"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Applies the sum-to-infinity formula $S_\\infty = \\frac{a}{1 - r}$ with $a = 3$ and $r = \\frac{1}{4}$.",
+          "part": "q4"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "Obtains the exact answer $4$.",
+          "part": "q4"
+        }
+      ],
+      "marks": 3,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "topic": "vectors",
+  "blind": false,
+  "generatedAt": "2026-12-10T17:07:50.246Z",
+  "note": "Read each question, then set \"reviewed\": true on the ones you accept before they are imported.",
+  "questions": [
+    {
+      "id": "gen-vectors-mxht86or-5",
+      "topic": "vectors",
+      "ask": "The points $A$, $B$ and $C$ have position vectors $\\mathbf{a} = \\mathbf{i} + 2\\mathbf{j} + 3\\mathbf{k}$, $\\mathbf{b} = 4\\mathbf{i} + 6\\mathbf{j} + 3\\mathbf{k}$ and $\\mathbf{c} = 4\\mathbf{i} + 2\\mathbf{j} - 1\\mathbf{k}$ relative to a fixed origin $O$. (a) Find $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$. (b) Find the area of triangle $ABC$.",
+      "parts": [
+        {
+          "id": "q5a",
+          "marks": 2,
+          "label": "a"
+        },
+        {
+          "id": "q5b",
+          "marks": 4,
+          "label": "b"
+        }
+      ],
+      "guide": [
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Attempts to find both $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$ by subtraction.",
+          "part": "q5a"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$\\overrightarrow{AB} = 3\\mathbf{i} + 4\\mathbf{j}$ and $\\overrightarrow{AC} = 3\\mathbf{i} - 4\\mathbf{k}$ (or column vectors).",
+          "part": "q5a"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Finds magnitudes $|\\overrightarrow{AB}| = 5$ and $|\\overrightarrow{AC}| = 5$, and their scalar product $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 9$. (Alternative: vector product route).",
+          "part": "q5b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Uses $\\cos \\theta = \\frac{9}{5 \\times 5}$ to find $\\sin \\theta = \\frac{\\sqrt{544}}{25}$ or equivalent angle method.",
+          "part": "q5b"
+        },
+        {
+          "code": "M1",
+          "marks": 1,
+          "award": "Applies area formula $\\frac{1}{2}ab \\sin \\theta$, e.g. $\\frac{1}{2} \\times 5 \\times 5 \\times \\frac{\\sqrt{544}}{25}$.",
+          "part": "q5b"
+        },
+        {
+          "code": "A1",
+          "marks": 1,
+          "award": "$2\\sqrt{34}$ (or exact equivalent).",
+          "part": "q5b"
+        }
+      ],
+      "marks": 6,
+      "reviewed": false,
+      "generatedBy": "gemini-3.5-flash-lite"
+    }
+  ]
+}
